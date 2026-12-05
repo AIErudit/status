@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Website",
+    "url": "https://aierudit.com/",
+    "icon": "https://icons.duckduckgo.com/ip3/aierudit.com.ico",
+    "slug": "website",
+    "status": "up",
+    "uptime": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.97%",
+    "time": 852,
+    "timeDay": 1090,
+    "timeWeek": 796,
+    "timeMonth": 809,
+    "timeYear": 852,
+    "dailyMinutesDown": {
+      "2026-06-23": 68
+    }
+  },
+  {
+    "name": "API",
+    "url": "https://aierudit.com/api/health",
+    "icon": "https://icons.duckduckgo.com/ip3/aierudit.com.ico",
+    "slug": "api",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 470,
+    "timeDay": 506,
+    "timeWeek": 406,
+    "timeMonth": 419,
+    "timeYear": 470,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Checkout & Payments",
+    "url": "https://aierudit.com/api/v1/health/stripe",
+    "icon": "https://icons.duckduckgo.com/ip3/aierudit.com.ico",
+    "slug": "checkout-and-payments",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.88%",
+    "time": 352,
+    "timeDay": 281,
+    "timeWeek": 302,
+    "timeMonth": 316,
+    "timeYear": 352,
+    "dailyMinutesDown": {
+      "2026-08-09": 311
+    }
+  },
+  {
+    "name": "Authentication",
+    "url": "https://aierudit.com/api/v1/auth/providers",
+    "icon": "https://icons.duckduckgo.com/ip3/aierudit.com.ico",
+    "slug": "authentication",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.88%",
+    "time": 313,
+    "timeDay": 210,
+    "timeWeek": 305,
+    "timeMonth": 306,
+    "timeYear": 313,
+    "dailyMinutesDown": {
+      "2026-08-09": 311
+    }
+  },
+  {
+    "name": "Email Delivery",
+    "url": "https://api.brevo.com/v3/account",
+    "icon": "https://icons.duckduckgo.com/ip3/api.brevo.com.ico",
+    "slug": "email-delivery",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 425,
+    "timeDay": 531,
+    "timeWeek": 381,
+    "timeMonth": 412,
+    "timeYear": 425,
+    "dailyMinutesDown": {}
+  }
+]
