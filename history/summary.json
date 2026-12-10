@@ -82,17 +82,19 @@
     "url": "https://api.brevo.com/v3/account",
     "icon": "https://icons.duckduckgo.com/ip3/api.brevo.com.ico",
     "slug": "email-delivery",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 423,
-    "timeDay": 275,
-    "timeWeek": 415,
-    "timeMonth": 401,
-    "timeYear": 423,
-    "dailyMinutesDown": {}
+    "time": 424,
+    "timeDay": 393,
+    "timeWeek": 427,
+    "timeMonth": 404,
+    "timeYear": 424,
+    "dailyMinutesDown": {
+      "2026-12-10": 0
+    }
   }
 ]
