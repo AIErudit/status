@@ -1,7 +1,7 @@
 url: https://api.brevo.com/v3/account
-status: down
-code: 503
-responseTime: 511
-lastUpdated: 2026-12-10T07:43:45.906Z
+status: up
+code: 401
+responseTime: 398
+lastUpdated: 2026-12-10T08:20:43.169Z
 startTime: 2026-06-10T20:34:35.824Z
 generator: Upptime <https://github.com/upptime/upptime>
