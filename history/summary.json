@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/aierudit.com.ico",
     "slug": "website",
     "status": "up",
-    "uptime": "99.97%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
-    "time": 841,
-    "timeDay": 762,
-    "timeWeek": 760,
-    "timeMonth": 805,
-    "timeYear": 841,
+    "uptimeYear": "99.98%",
+    "time": 843,
+    "timeDay": 1167,
+    "timeWeek": 841,
+    "timeMonth": 820,
+    "timeYear": 843,
     "dailyMinutesDown": {
       "2026-06-23": 68
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 462,
-    "timeDay": 332,
-    "timeWeek": 385,
-    "timeMonth": 415,
-    "timeYear": 462,
+    "time": 463,
+    "timeDay": 691,
+    "timeWeek": 443,
+    "timeMonth": 425,
+    "timeYear": 463,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
-    "time": 348,
-    "timeDay": 146,
-    "timeWeek": 294,
-    "timeMonth": 319,
-    "timeYear": 348,
+    "time": 350,
+    "timeDay": 693,
+    "timeWeek": 377,
+    "timeMonth": 336,
+    "timeYear": 350,
     "dailyMinutesDown": {
       "2026-08-09": 311
     }
@@ -69,9 +69,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 311,
-    "timeDay": 215,
-    "timeWeek": 310,
-    "timeMonth": 299,
+    "timeDay": 250,
+    "timeWeek": 296,
+    "timeMonth": 300,
     "timeYear": 311,
     "dailyMinutesDown": {
       "2026-08-09": 311
@@ -85,14 +85,14 @@
     "status": "up",
     "uptime": "99.99%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.63%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "99.99%",
-    "time": 422,
-    "timeDay": 294,
-    "timeWeek": 405,
-    "timeMonth": 406,
-    "timeYear": 422,
+    "time": 423,
+    "timeDay": 613,
+    "timeWeek": 428,
+    "timeMonth": 415,
+    "timeYear": 423,
     "dailyMinutesDown": {
       "2026-12-10": 37
     }
